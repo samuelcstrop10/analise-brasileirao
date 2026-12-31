@@ -1,65 +1,66 @@
-Minhas notas
-Ambiente
+# Minhas notas
 
-python -m venv .venv cria o ambiente virtual do projeto
+## Ambiente
 
-.venv\Scripts\activate ativa o ambiente
+`python -m venv .venv` cria o ambiente virtual do projeto
 
-pip install pandas matplotlib ipykernel instala as bibliotecas
+`.venv\Scripts\activate` ativa o ambiente
 
-Carregar e explorar
+`pip install pandas matplotlib ipykernel` instala as bibliotecas
 
-import pandas as pd importa o pandas com o apelido pd
+## Carregar e explorar
 
-df = pd.read_csv(url) lê o CSV e guarda a tabela com o nome df
+`import pandas as pd` importa o pandas com o apelido pd
 
-df.head() mostra as primeiras linhas
+`df = pd.read_csv(url)` lê o CSV e guarda a tabela com o nome df
 
-df.shape mostra o número de linhas e colunas
+`df.head()` mostra as primeiras linhas
 
-df.info() mostra tipos e valores preenchidos
+`df.shape` mostra o número de linhas e colunas
 
-Limpar e preparar
+`df.info()` mostra tipos e valores preenchidos
 
-pd.to_datetime() converte texto em data
+## Limpar e preparar
 
-.dt.year pega o ano de uma data
+`pd.to_datetime()` converte texto em data
 
-df.loc[linhas, "coluna"] = valor altera só as linhas escolhidas
+`.dt.year` pega o ano de uma data
 
-Analisar
+`df.loc[linhas, "coluna"] = valor` altera só as linhas escolhidas
 
-df["a"] == df["b"] compara as colunas e responde True ou False em cada linha
+## Analisar
 
-df["vencedor"] == "-" compara uma coluna com um texto
+`df["a"] == df["b"]` compara as colunas e responde True ou False em cada linha
 
-.mean() calcula a média. Em True e False, dá a proporção de True
+`df["vencedor"] == "-"` compara uma coluna com um texto
 
-df.groupby("temporada") separa os dados em grupos, um por temporada
+`.mean()` calcula a média. Em True e False, dá a proporção de True
+
+`df.groupby("temporada")` separa os dados em grupos, um por temporada
 
 Aproveitamento é (3 x vitórias + empates) / 3
 
-Gráficos
+## Gráficos
 
-import matplotlib.pyplot as plt importa a ferramenta de gráficos
+`import matplotlib.pyplot as plt` importa a ferramenta de gráficos
 
-plt.plot() desenha uma linha, e label dá nome a ela
+`plt.plot()` desenha uma linha, e `label` dá nome a ela
 
-plt.title(), plt.xlabel() e plt.ylabel() escrevem os textos
+`plt.title()`, `plt.xlabel()` e `plt.ylabel()` escrevem os textos
 
-plt.ylim() define o limite do eixo vertical
+`plt.ylim()` define o limite do eixo vertical
 
-plt.legend() mostra a legenda
+`plt.legend()` mostra a legenda
 
-plt.savefig() salva a imagem e plt.show() mostra o gráfico
+`plt.savefig()` salva a imagem e `plt.show()` mostra o gráfico
 
-Erros e dúvidas
+## Erros e dúvidas
 
-NameError: usei uma variável antes de rodar a célula que a cria.
+`NameError`: usei uma variável antes de rodar a célula que a cria.
 
-KeyError: pedi uma coluna que não existe.
+`KeyError`: pedi uma coluna que não existe.
 
-A data continuava como texto: o df.info() estava antes da conversão.
+A data continuava como texto: o `df.info()` estava antes da conversão.
 
 Na conta, sem parênteses, o Python faz a divisão primeiro.
 
